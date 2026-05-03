@@ -1,0 +1,119 @@
+* {
+    font-family: system-ui;
+}
+
+body {
+    direction: rtl;
+}
+
+h1 {
+    text-align: center;
+    color: palevioletred;
+    padding-top: 40px;
+}
+
+img {
+    width: 100%;
+}
+
+#login input {
+    border: 2px solid palevioletred;
+    border-radius: 20px;
+    padding: 12px 40px;
+    margin-top: 10px;
+}
+
+.card_btn {
+    width: 200px;
+    height: 200px;
+    background: rgb(255 179 203);
+    margin: 5px;
+}
+
+.card_btn:hover {
+    box-shadow: 0 0 5px #0000006e;
+    background: rgb(255, 233, 240);
+}
+
+#blackboard {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#login {
+    border: 3px solid palevioletred;
+    border-radius: 20px;
+    width: 35%;
+    background: rgb(255, 233, 240);
+    box-shadow: 0px 0px 5px #00000094;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 110px;
+}
+
+.inputs {
+    padding: 23px;
+    text-align: center;
+}
+
+#errorName,
+#errorPas {
+    padding-top: 0;
+    color: #ff0053;
+    text-shadow: 0 0 3px #00000099;
+}
+
+.loginBtn {
+    border: 2px solid palevioletred;
+    border-radius: 32px;
+    padding: 15px 50px;
+    color: #fff;
+    background: palevioletred;
+    transition: all .3s;
+    margin: 20px;
+}
+
+.loginBtn:hover {
+    color: palevioletred;
+    background: rgb(255, 233, 240);
+    font-weight: bold;
+}
+
+.notExist {
+    background: #fff;
+    border: none;
+}
+
+.card_btn.notExist:hover {
+    box-shadow: 0 0 0px #0000006e;
+    background: #fff;
+}
+
+#playAgain {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#gameTime,
+#score {
+    width: 100px;
+    margin-right: auto;
+    padding: 12px;
+    text-align: center;
+}
+
+.divscores {
+    display: inline-block;
+    margin: 13px;
+    border-left: 2px solid palevioletred;
+    padding-left: 25px;
+}
+
+#scores5 :first-child {
+    border-right: 2px solid palevioletred;
+    padding-right: 25px;
+}
